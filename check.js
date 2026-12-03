@@ -56,6 +56,7 @@ for (let i = 0; i < 32; i++) {
             <select>
                 <option>In</option>
                 <option>Out</option>
+                <option>#</option>
             </select>
         </td>
 
